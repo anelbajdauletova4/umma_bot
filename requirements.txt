@@ -1,0 +1,9 @@
+python-telegram-bot
+pandas
+pdfplumber
+openai
+openpyxl
+gspread
+python-dotenv
+google-auth
+google-auth-oauthlib
